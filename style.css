@@ -1,0 +1,328 @@
+ /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+    }
+
+    body {
+      color: #333;
+      background: #f8f9fa;
+      line-height: 1.6;
+    }
+
+    /* UTILS */
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 8px;
+      border: none;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background: #e63946;
+      color: white;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #e63946;
+      color: #333;
+    }
+
+    /* HEADER */
+    header {
+      background: #1d3557;
+      color: white;
+      padding: 12px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.5em;
+      font-weight: 700;
+    }
+
+    .nav {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-link {
+      color: white;
+      text-decoration: none;
+      font-size: 0.95em;
+      font-weight: 500;
+    }
+
+    /* HERO */
+    .hero {
+      padding: 60px 0 40px;
+      background: linear-gradient(135deg, #f1faee 0%, #a8dadc 100%);
+    }
+
+    .hero-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 1.9em;
+      margin-bottom: 10px;
+      color: #1d3557;
+    }
+
+    .hero p {
+      font-size: 1.1em;
+      color: #457b9d;
+      max-width: 600px;
+      margin-bottom: 20px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    /* SECTION UTILE */
+    .section {
+      padding: 50px 0;
+    }
+
+    .section-title {
+      font-size: 1.4em;
+      color: #1d3557;
+      text-align: center;
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: #457b9d;
+      max-width: 700px;
+      margin: 0 auto 30px;
+    }
+
+    /* CARDS */
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 320px;
+      padding: 16px;
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+
+    .card-title {
+      font-size: 1.1em;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .card-price {
+      font-weight: 600;
+      color: #e63946;
+      margin-bottom: 6px;
+    }
+
+    .card-desc {
+      font-size: 0.9em;
+      color: #666;
+      margin-bottom: 12px;
+    }
+
+    /* WHY US */
+    .why-us-list {
+      max-width: 700px;
+      margin: 0 auto 0;
+      text-align: center;
+    }
+
+    .why-us-item {
+      margin-bottom: 12px;
+      font-size: 1em;
+    }
+
+    .why-us-item strong {
+      color: #1d3557;
+    }
+
+    /* DELIVERY / PROCESS */
+    .process {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+    }
+
+    .step {
+      flex: 1;
+      min-width: 220px;
+      background: white;
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .step-number {
+      display: inline-block;
+      width: 28px;
+      height: 28px;
+      background: #1d3557;
+      color: white;
+      border-radius: 50%;
+      font-size: 0.9em;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    /* REVIEWS */
+    .reviews {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+    }
+
+    .review {
+      background: white;
+      border-radius: 12px;
+      padding: 16px;
+      max-width: 300px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    .review-star {
+      color: #fca311;
+      font-size: 1.1em;
+    }
+
+    /* PAYMENT */
+    .payment-methods {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin: 16px 0;
+    }
+
+    .payment-badge {
+      background: #1d3557;
+      color: white;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.9em;
+      font-weight: 600;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #1d3557;
+      color: white;
+      padding: 30px 0 15px;
+      text-align: center;
+    }
+
+    .footer-links {
+      margin-bottom: 15px;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .footer-links a {
+      color: #a8dadc;
+      text-decoration: none;
+      font-size: 0.9em;
+    }
+
+    .footer-text {
+      font-size: 0.85em;
+      color: #a8dadc;
+    }
+
+    /* WHATSAPP BUTTON */
+    .whatsapp-float {
+      position: fixed;
+      right: 60px;
+      bottom: 30px;
+      width: 66px;
+      height: 66px;
+      border-radius: 50px;
+      /*background: #e6efe9;*/
+      color: rgb(4, 125, 18);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      display: flex;
+      align-items: right;
+      justify-content: right;
+      font-size: 50px;
+      z-index: 999;
+      text-decoration: none;
+      transition: transform 0.3s ease, opacity 0.2s ease;
+      width: 35px;
+      height: 68px;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.05);
+      opacity: 0.95;
+    }
+
+    /* MOBILE */
+    @media (max-width: 550px) {
+      .hero h1 {
+        font-size: 1.5em;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .btn {
+        width: 100%;
+        max-width: 280px;
+      }
+    }
